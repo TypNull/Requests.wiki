@@ -19,3 +19,11 @@
  - Implementation
    - [OwnRequest](Base-Classes#textcolorgreenowncolornonerequest-class)
 </details>
+<details>
+ <summary>[[Options]]</summary>
+
+- [IRequestOptions](Options#textcolororangeicolornonerequestoptionscolorlightgreentcompletedcolornonecolormaroontfailedcolornone)
+- [RequestOptions](Options#textrequestoptionscolorlightgreentcompletedcolornonecolormaroontfailedcolornone-record)
+- [RequestState](Options#textrequeststate-enum)
+- [RequestPriority](Options#textnotifydelegates-collection)
+</details>
