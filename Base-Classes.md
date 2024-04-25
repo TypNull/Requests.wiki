@@ -40,16 +40,16 @@ The `IRequest` interface defines the properties and methods necessary for the `R
   - Stops ongoing processes gracefully and saves their current state.
 
 
-## $\text{Request<\color{lightblue}TOptions\color{none},\color{lightgreen}TCompleted\color{none},\color{maroon}TFailed\color{none}>}$ Abstract Class
+## $\text{Request<\color{orange}TOptions\color{none},\color{green}TCompleted\color{none},\color{red}TFailed\color{none}>}$ Abstract Class
 
 The abstract `Request<>` class implements fundamental functionalities for managing requests within the `RequestHandler`. It implements `IRequest` and is generic, allowing for three type parameters.
 
 ### Generic Parameters:
-- **$\text{\color{lightblue}TOptions}$**: Type: `RequestOptions<TCompleted, TFailed>`
+- **$\text{\color{orange}TOptions}$**: Type: `RequestOptions<TCompleted, TFailed>`
   - Specifies which `RequestOptions` should be used by the `Request<>`.
-- **$\text{\color{lightgreen}TCompleted}$**: Type: None
+- **$\text{\color{green}TCompleted}$**: Type: None
   - Represents the return type when the `Request<>` completes successfully.
-- **$\text{\color{maroon}TFailed}$**: Type: None
+- **$\text{\color{red}TFailed}$**: Type: None
   - Represents the return type when the `Request<>` fails to run successfully after all retries.
 
 ### Properties:
