@@ -4,12 +4,12 @@
 - [RequestState](#textrequeststate-enum)
 - [RequestPriority](#textnotifydelegates-collection)
 
-## $\text{\color{orange}I\color{none}RequestOptions<\color{green}TCompleted\color{none},\color{red}TFailed\color{none}>}$
+## $\text{\color{orange}I\color{none}RequestOptions<\color{green}TCompleated\color{none},\color{red}TFailed\color{none}>}$
 
 The `IRequestOptions<>` interface serves as a blueprint for defining properties and methods necessary for a `Request<>`. It is a generic interface, allowing for two type parameters:
 
 ### Generic Parameters:
-- **$\text{\color{green}TCompleted}$**: Type: None
+- **$\text{\color{green}TCompleated}$**: Type: None
   - Represents the return type when the `Request<>` completes successfully.
 - **$\text{\color{red}TFailed}$**: Type: None
   - Represents the return type when the `Request<>` fails to run successfully after all retries.
@@ -39,12 +39,12 @@ The `IRequestOptions<>` interface serves as a blueprint for defining properties 
   - Event that is going to be invoked when the `Request<>` fails.
 
 
-## $\text{RequestOptions<\color{green}TCompleted\color{none},\color{red}TFailed\color{none}>}$ Record
+## $\text{RequestOptions<\color{green}TCompleated\color{none},\color{red}TFailed\color{none}>}$ Record
 
 The `RequestOptions<>` record provides the functionalities of `IRequestOptions<>`. It inherits from `IRequestOptions<>` and includes its generic parameters.
 
 ### Generic Parameters:
-- **$\text{\color{green}TCompleted}$**: Type: None
+- **$\text{\color{green}TCompleated}$**: Type: None
   - Represents the return type when the `Request<>` completes successfully.
 - **$\text{\color{red}TFailed}$**: Type: None
   - Represents the return type when the `Request<>` fails to run successfully after all retries.
@@ -68,7 +68,7 @@ The `RequestOptions<>` record provides the functionalities of `IRequestOptions<>
   - Event that is going to be invoked when the `Request<>` is canceled.
 - **RequestStarted**: Type: `Nullable<Notify<IRequest>>`
   - Event that is going to be invoked when the `Request<>` starts.
-- **RequestCompleted**: Type: `Nullable<Notify<IRequest, TCompleted>>`
+- **RequestCompleted**: Type: `Nullable<Notify<IRequest, TCompleated>>`
   - Event that is going to be invoked when the `Request<>` is completed successfully.
 - **RequestFailed**: Type: `Nullable<Notify<IRequest, TFailed>>`
   - Event that is going to be invoked when the `Request<>` fails.
