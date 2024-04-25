@@ -2,16 +2,16 @@
 Welcome to the documentation page for the classes located in the main directory of this project. Below, you’ll find a summary of the key classes and their functionalities.
 ## Summary
  - Base classes
-   - IRequest
-   - Request<>
-   - RequestReturn
-   - RequestHandler
+   - [IRequest](#textcolororangeicolornonerequest-interface)
+   - [Request<>](#textrequestcolorlightbluetoptionscolornonecolorlightgreentcompletedcolornonecolormaroontfailedcolornone-abstract-class)
+   - [RequestReturn](#textrequestreturn-class)
+   - [RequestHandler](#textrequsthandler-class)
  - Container
-   - RequestContainer
-   - ProgressableContainer
-   - IProgressableRequest
+   - [RequestContainer](#textrequestcontainercolororangetoptionscolornone-class)
+   - [ProgressableContainer](#textprogressablecontainercolororangetoptionscolornone)
+   - [IProgressableRequest](#textcolororangeicolornoneprogressablerequest-interface)
  - Implementation
-   - OwnRequest
+   - [OwnRequest](#textcolorgreenowncolornonerequest-class)
 
 ## $\text{\color{orange}I\color{none}Request}$ Interface
 
