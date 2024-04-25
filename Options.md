@@ -4,14 +4,14 @@
 - [RequestState](#textrequeststate-enum)
 - [RequestPriority](#textnotifydelegates-collection)
 
-## $\text{\color{orange}I\color{none}RequestOptions<\color{lightgreen}TCompleted\color{none},\color{maroon}TFailed\color{none}>}$
+## $\text{\color{orange}I\color{none}RequestOptions<\color{green}TCompleted\color{none},\color{red}TFailed\color{none}>}$
 
 The `IRequestOptions<>` interface serves as a blueprint for defining properties and methods necessary for a `Request<>`. It is a generic interface, allowing for two type parameters:
 
 ### Generic Parameters:
-- **$\text{\color{lightgreen}TCompleted}$**: Type: None
+- **$\text{\color{green}TCompleted}$**: Type: None
   - Represents the return type when the `Request<>` completes successfully.
-- **$\text{\color{maroon}TFailed}$**: Type: None
+- **$\text{\color{red}TFailed}$**: Type: None
   - Represents the return type when the `Request<>` fails to run successfully after all retries.
 
 ### Properties:
@@ -39,14 +39,14 @@ The `IRequestOptions<>` interface serves as a blueprint for defining properties 
   - Event that is going to be invoked when the `Request<>` fails.
 
 
-## $\text{RequestOptions<\color{lightgreen}TCompleted\color{none},\color{maroon}TFailed\color{none}>}$ Record
+## $\text{RequestOptions<\color{green}TCompleted\color{none},\color{red}TFailed\color{none}>}$ Record
 
 The `RequestOptions<>` record provides the functionalities of `IRequestOptions<>`. It inherits from `IRequestOptions<>` and includes its generic parameters.
 
 ### Generic Parameters:
-- **$\text{\color{lightgreen}TCompleted}$**: Type: None
+- **$\text{\color{green}TCompleted}$**: Type: None
   - Represents the return type when the `Request<>` completes successfully.
-- **$\text{\color{maroon}TFailed}$**: Type: None
+- **$\text{\color{red}TFailed}$**: Type: None
   - Represents the return type when the `Request<>` fails to run successfully after all retries.
 
 ### Properties:
