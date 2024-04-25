@@ -40,14 +40,14 @@ The `IRequest` interface defines the properties and methods necessary for the `R
   - Stops ongoing processes gracefully and saves their current state.
 
 
-## $\text{Request<\color{orange}TOptions\color{none},\color{green}TCompleted\color{none},\color{red}TFailed\color{none}>}$ Abstract Class
+## $\text{Request<\color{orange}TOptions\color{none},\color{green}TCompleated\color{none},\color{red}TFailed\color{none}>}$ Abstract Class
 
 The abstract `Request<>` class implements fundamental functionalities for managing requests within the `RequestHandler`. It implements `IRequest` and is generic, allowing for three type parameters.
 
 ### Generic Parameters:
-- **$\text{\color{orange}TOptions}$**: Type: `RequestOptions<TCompleted, TFailed>`
+- **$\text{\color{orange}TOptions}$**: Type: `RequestOptions<TCompleated, TFailed>`
   - Specifies which `RequestOptions` should be used by the `Request<>`.
-- **$\text{\color{green}TCompleted}$**: Type: None
+- **$\text{\color{green}TCompleated}$**: Type: None
   - Represents the return type when the `Request<>` completes successfully.
 - **$\text{\color{red}TFailed}$**: Type: None
   - Represents the return type when the `Request<>` fails to run successfully after all retries.
@@ -265,7 +265,7 @@ The `IProgressableRequest` interface provides an interface to be used in `Progre
 
 ## $\text{\color{green}Own\color{none}Request}$ Class
 
-The `OwnRequest` class implements the basic functionality of the `Request` base class. It utilizes `VoidStruct` for both the $\text{\color{lightgreen}TCompleted}$ and $\text{\color{maroon}TFailed}$ parameters.
+The `OwnRequest` class implements the basic functionality of the `Request` base class. It utilizes `VoidStruct` for both the $\text{\color{green}TCompleated}$ and $\text{\color{red}TFailed}$ parameters.
 
 ### Methods:
 - **Constructor**:
