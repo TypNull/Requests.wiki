@@ -38,6 +38,8 @@ The `IRequest` interface defines the properties and methods necessary for the `R
   - Cancels all ongoing processes and disposes of the implementation.
 - **Pause**: Type: `void`
   - Stops ongoing processes gracefully and saves their current state.
+- **TrySetIdle**: Type: `bool`
+  - Tries to set the State of the `IRequest` implementation to idle for manual processing by a `RequestHandler`.
 
 
 ## $\text{Request<\color{orange}TOptions\color{none},\color{green}TCompleated\color{none},\color{red}TFailed\color{none}>}$ Abstract Class
@@ -83,6 +85,8 @@ The abstract `Request<>` class implements fundamental functionalities for managi
   - Deploys the request into the `RequestHandler`.
 - **Pause**: Type: `void`
   - Pauses the `RequestState`.
+- **TrySetIdle**: Type: `bool`
+  - Attempts to set the state of the `Request<>` implementation to idle, either for manual addition to a `RequestHandler` or for manual execution using the `IRequest.StartRequestAsync` method.
 - **Cancel**: Type: `void`
   - Cancels the `Request<>`, including the `CancellationTokenSource`, and sets the state to canceled.
 - **Wait**: Type: `void`
@@ -136,7 +140,7 @@ The `RequestHandler` class manages all `IRequest` objects in the priority channe
   - A function to dynamically calculate the parallelism while the handler is running.
 - **MaxParallelism**: Type: `int`
   - The value that represents the highest possible degree of parallelism.
-- **CT**: Type: `CancellationToken`
+- **CancellationToken**: Type: `CancellationToken`
   - The main cancellation token of a `Handler` instance. It applies to all requests within the handler instance.
 - **MainRequestHandlers**: Type: `static RequestHandler[]`
   - Two preset main handlers that can be used to handle requests.
@@ -214,6 +218,8 @@ The `RequestContainer<>` class implements fundamental functionalities for groupi
   - Starts all `IRequest` objects.
 - **Pause**: Type: `void`
   - Pauses all `IRequest` objects.
+- **TrySetIdle**: Type: `bool`
+  - Attempts to set the all states of the `Request<>` objects to idle.
 - **Cancel**: Type: `void`
   - Cancels all `IRequest` objects.
 - **Dispose**: Type: `void`
