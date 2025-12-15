@@ -2,7 +2,8 @@
 - [IRequestOptions](#textcolororangeicolornonerequestoptionscolorlightgreentcompletedcolornonecolormaroontfailedcolornone)
 - [RequestOptions](#textrequestoptionscolorlightgreentcompletedcolornonecolormaroontfailedcolornone-record)
 - [RequestState](#textrequeststate-enum)
-- [RequestPriority](#textnotifydelegates-collection)
+- [RequestPriority](#textrequestpriority-enum)
+- [NotifyDelegates](#textnotifydelegates-collection)
 
 ## $\text{\color{orange}I\color{none}RequestOptions<\color{green}TCompleated\color{none},\color{red}TFailed\color{none}>}$
 

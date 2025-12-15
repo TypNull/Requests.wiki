@@ -1,11 +1,14 @@
 # Classes in the main directory:
-Welcome to the documentation page for the classes located in the main directory of this project. Below, you’ll find a summary of the key classes and their functionalities.
+Welcome to the documentation page for the classes located in the main
+directory of this project. Below, you’ll find a summary of the key
+classes and their functionalities.
+
 ## Summary
  - Base classes
    - [IRequest](#textcolororangeicolornonerequest-interface)
    - [Request<>](#textrequestcolorlightbluetoptionscolornonecolorlightgreentcompletedcolornonecolormaroontfailedcolornone-abstract-class)
    - [RequestReturn](#textrequestreturn-class)
-   - [RequestHandler](#textrequsthandler-class)
+   - [RequestHandler](#textrequesthandler-class)
  - Container
    - [RequestContainer](#textrequestcontainercolororangetoptionscolornone-class)
    - [ProgressableContainer](#textprogressablecontainercolororangetoptionscolornone)
@@ -44,7 +47,9 @@ The `IRequest` interface defines the properties and methods necessary for the `R
 
 ## $\text{Request<\color{orange}TOptions\color{none},\color{green}TCompleated\color{none},\color{red}TFailed\color{none}>}$ Abstract Class
 
-The abstract `Request<>` class implements fundamental functionalities for managing requests within the `RequestHandler`. It implements `IRequest` and is generic, allowing for three type parameters.
+The abstract `Request<>` class implements fundamental functionalities
+for managing requests within the `RequestHandler`. It implements
+`IRequest` and is generic, allowing for three type parameters.
 
 ### Generic Parameters:
 - **$\text{\color{orange}TOptions}$**: Type: `RequestOptions<TCompleated, TFailed>`
@@ -127,7 +132,7 @@ The `RequestReturn` class is an anonymous class used within the `Request<>` to h
 - **Successful**: Type: `bool`
   - Description: Indicates whether the `Request<>` was successful.
 
-## $\text{RequstHandler}$ Class
+## $\text{RequestHandler}$ Class
 
 The `RequestHandler` class manages all `IRequest` objects in the priority channel. It starts and restarts them if they fail. Additionally, it handles the degree of parallelism and manages the main cancellation token.
 
